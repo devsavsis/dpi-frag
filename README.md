@@ -1,5 +1,8 @@
 # dpi-frag
 
+[![CI](https://github.com/ImSavsis/dpi-frag/actions/workflows/ci.yml/badge.svg)](https://github.com/ImSavsis/dpi-frag/actions/workflows/ci.yml)
+[![license](https://img.shields.io/github/license/ImSavsis/dpi-frag.svg)](https://github.com/ImSavsis/dpi-frag/blob/master/LICENSE)
+
 локальный socks5 прокси на C++, режет TLS ClientHello так что DPI не видит SNI одним куском.
 
 ```mermaid
