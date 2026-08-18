@@ -6,9 +6,9 @@ Written for Windows, built with CMake and MSVC. No raw sockets, no drivers, work
 
 ## Docs
 
-- [README](https://github.com/ImSavsis/dpi-frag/blob/master/README.md): build and usage instructions, architecture diagram
-- [src/main.cpp](https://github.com/ImSavsis/dpi-frag/blob/master/src/main.cpp): SOCKS5 handshake and relay logic
-- [src/sni_split.cpp](https://github.com/ImSavsis/dpi-frag/blob/master/src/sni_split.cpp): TLS ClientHello parser that finds the SNI split point
+- [README](https://github.com/devsavsis/dpi-frag/blob/master/README.md): build and usage instructions, architecture diagram
+- [src/main.cpp](https://github.com/devsavsis/dpi-frag/blob/master/src/main.cpp): SOCKS5 handshake and relay logic
+- [src/sni_split.cpp](https://github.com/devsavsis/dpi-frag/blob/master/src/sni_split.cpp): TLS ClientHello parser that finds the SNI split point
 
 ## Notes
 
